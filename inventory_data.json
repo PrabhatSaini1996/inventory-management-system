@@ -1,0 +1,1012 @@
+[
+    {
+        "Product ID":"P001",
+        "Product Name":"Keyboard",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":400,
+        "Selling Price (\u20b9)":600,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":1200
+    },
+    {
+        "Product ID":"P002",
+        "Product Name":"Mouse",
+        "Category":"Electronics",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":200,
+        "Selling Price (\u20b9)":350,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":12000
+    },
+    {
+        "Product ID":"P003",
+        "Product Name":"Notebook",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":40,
+        "Selling Price (\u20b9)":60,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":1000
+    },
+    {
+        "Product ID":"P004",
+        "Product Name":"USB Cable",
+        "Category":"Accessories",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":120,
+        "Selling Price (\u20b9)":200,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":1440
+    },
+    {
+        "Product ID":"P005",
+        "Product Name":"Office Chair",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":2500,
+        "Selling Price (\u20b9)":3200,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":225000
+    },
+    {
+        "Product ID":"P006",
+        "Product Name":"Monitor",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":6500,
+        "Selling Price (\u20b9)":8200,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":292500
+    },
+    {
+        "Product ID":"P007",
+        "Product Name":"Pen Pack",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":50,
+        "Selling Price (\u20b9)":80,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":1250
+    },
+    {
+        "Product ID":"P008",
+        "Product Name":"Laptop Stand",
+        "Category":"Accessories",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":700,
+        "Selling Price (\u20b9)":1100,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":5600
+    },
+    {
+        "Product ID":"P009",
+        "Product Name":"Desk",
+        "Category":"Furniture",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":4200,
+        "Selling Price (\u20b9)":5500,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":315000
+    },
+    {
+        "Product ID":"P010",
+        "Product Name":"Headphones",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":900,
+        "Selling Price (\u20b9)":1400,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":40500
+    },
+    {
+        "Product ID":"P011",
+        "Product Name":"Printer Paper",
+        "Category":"Stationery",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":220,
+        "Selling Price (\u20b9)":300,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":3960
+    },
+    {
+        "Product ID":"P012",
+        "Product Name":"Webcam",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":1200,
+        "Selling Price (\u20b9)":1800,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":3600
+    },
+    {
+        "Product ID":"P013",
+        "Product Name":"Power Bank",
+        "Category":"Electronics",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":900,
+        "Selling Price (\u20b9)":1350,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":67500
+    },
+    {
+        "Product ID":"P014",
+        "Product Name":"File Folder",
+        "Category":"Stationery",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":25,
+        "Selling Price (\u20b9)":40,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":800
+    },
+    {
+        "Product ID":"P015",
+        "Product Name":"Desk Lamp",
+        "Category":"Furniture",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":650,
+        "Selling Price (\u20b9)":950,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":7800
+    },
+    {
+        "Product ID":"P016",
+        "Product Name":"HDMI Cable",
+        "Category":"Accessories",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":180,
+        "Selling Price (\u20b9)":280,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":540
+    },
+    {
+        "Product ID":"P017",
+        "Product Name":"Mouse Pad",
+        "Category":"Accessories",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":90,
+        "Selling Price (\u20b9)":150,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":5400
+    },
+    {
+        "Product ID":"P018",
+        "Product Name":"Stapler",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":110,
+        "Selling Price (\u20b9)":160,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":2750
+    },
+    {
+        "Product ID":"P019",
+        "Product Name":"Router",
+        "Category":"Electronics",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":1500,
+        "Selling Price (\u20b9)":2200,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":18000
+    },
+    {
+        "Product ID":"P020",
+        "Product Name":"Bookshelf",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":3200,
+        "Selling Price (\u20b9)":4300,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":288000
+    },
+    {
+        "Product ID":"P021",
+        "Product Name":"Keyboard",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":416,
+        "Selling Price (\u20b9)":624,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":18720
+    },
+    {
+        "Product ID":"P022",
+        "Product Name":"Mouse",
+        "Category":"Electronics",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":208,
+        "Selling Price (\u20b9)":364,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":5200
+    },
+    {
+        "Product ID":"P023",
+        "Product Name":"Notebook",
+        "Category":"Stationery",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":42,
+        "Selling Price (\u20b9)":62,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":336
+    },
+    {
+        "Product ID":"P024",
+        "Product Name":"USB Cable",
+        "Category":"Accessories",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":125,
+        "Selling Price (\u20b9)":208,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":9375
+    },
+    {
+        "Product ID":"P025",
+        "Product Name":"Office Chair",
+        "Category":"Furniture",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":2600,
+        "Selling Price (\u20b9)":3328,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":117000
+    },
+    {
+        "Product ID":"P026",
+        "Product Name":"Monitor",
+        "Category":"Electronics",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":6760,
+        "Selling Price (\u20b9)":8528,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":121680
+    },
+    {
+        "Product ID":"P027",
+        "Product Name":"Pen Pack",
+        "Category":"Stationery",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":52,
+        "Selling Price (\u20b9)":83,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":156
+    },
+    {
+        "Product ID":"P028",
+        "Product Name":"Laptop Stand",
+        "Category":"Accessories",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":728,
+        "Selling Price (\u20b9)":1144,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":54600
+    },
+    {
+        "Product ID":"P029",
+        "Product Name":"Desk",
+        "Category":"Furniture",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":4368,
+        "Selling Price (\u20b9)":5720,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":139776
+    },
+    {
+        "Product ID":"P030",
+        "Product Name":"Headphones",
+        "Category":"Electronics",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":936,
+        "Selling Price (\u20b9)":1456,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":11232
+    },
+    {
+        "Product ID":"P031",
+        "Product Name":"Printer Paper",
+        "Category":"Stationery",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":229,
+        "Selling Price (\u20b9)":312,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":687
+    },
+    {
+        "Product ID":"P032",
+        "Product Name":"Webcam",
+        "Category":"Electronics",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":1248,
+        "Selling Price (\u20b9)":1872,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":74880
+    },
+    {
+        "Product ID":"P033",
+        "Product Name":"Power Bank",
+        "Category":"Electronics",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":936,
+        "Selling Price (\u20b9)":1404,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":23400
+    },
+    {
+        "Product ID":"P034",
+        "Product Name":"File Folder",
+        "Category":"Stationery",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":26,
+        "Selling Price (\u20b9)":42,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":312
+    },
+    {
+        "Product ID":"P035",
+        "Product Name":"Desk Lamp",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":676,
+        "Selling Price (\u20b9)":988,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":60840
+    },
+    {
+        "Product ID":"P036",
+        "Product Name":"HDMI Cable",
+        "Category":"Accessories",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":187,
+        "Selling Price (\u20b9)":291,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":8415
+    },
+    {
+        "Product ID":"P037",
+        "Product Name":"Mouse Pad",
+        "Category":"Accessories",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":94,
+        "Selling Price (\u20b9)":156,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":2350
+    },
+    {
+        "Product ID":"P038",
+        "Product Name":"Stapler",
+        "Category":"Stationery",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":114,
+        "Selling Price (\u20b9)":166,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":912
+    },
+    {
+        "Product ID":"P039",
+        "Product Name":"Router",
+        "Category":"Electronics",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":1560,
+        "Selling Price (\u20b9)":2288,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":117000
+    },
+    {
+        "Product ID":"P040",
+        "Product Name":"Bookshelf",
+        "Category":"Furniture",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":3328,
+        "Selling Price (\u20b9)":4472,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":149760
+    },
+    {
+        "Product ID":"P041",
+        "Product Name":"Keyboard",
+        "Category":"Electronics",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":432,
+        "Selling Price (\u20b9)":648,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":7776
+    },
+    {
+        "Product ID":"P042",
+        "Product Name":"Mouse",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":216,
+        "Selling Price (\u20b9)":378,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":648
+    },
+    {
+        "Product ID":"P043",
+        "Product Name":"Notebook",
+        "Category":"Stationery",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":43,
+        "Selling Price (\u20b9)":65,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":3225
+    },
+    {
+        "Product ID":"P044",
+        "Product Name":"USB Cable",
+        "Category":"Accessories",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":130,
+        "Selling Price (\u20b9)":216,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":4160
+    },
+    {
+        "Product ID":"P045",
+        "Product Name":"Office Chair",
+        "Category":"Furniture",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":2700,
+        "Selling Price (\u20b9)":3456,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":32400
+    },
+    {
+        "Product ID":"P046",
+        "Product Name":"Monitor",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":7020,
+        "Selling Price (\u20b9)":8856,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":21060
+    },
+    {
+        "Product ID":"P047",
+        "Product Name":"Pen Pack",
+        "Category":"Stationery",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":54,
+        "Selling Price (\u20b9)":86,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":3240
+    },
+    {
+        "Product ID":"P048",
+        "Product Name":"Laptop Stand",
+        "Category":"Accessories",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":756,
+        "Selling Price (\u20b9)":1188,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":18900
+    },
+    {
+        "Product ID":"P049",
+        "Product Name":"Desk",
+        "Category":"Furniture",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":4536,
+        "Selling Price (\u20b9)":5940,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":54432
+    },
+    {
+        "Product ID":"P050",
+        "Product Name":"Headphones",
+        "Category":"Electronics",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":972,
+        "Selling Price (\u20b9)":1512,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":87480
+    },
+    {
+        "Product ID":"P051",
+        "Product Name":"Printer Paper",
+        "Category":"Stationery",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":238,
+        "Selling Price (\u20b9)":324,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":10710
+    },
+    {
+        "Product ID":"P052",
+        "Product Name":"Webcam",
+        "Category":"Electronics",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":1296,
+        "Selling Price (\u20b9)":1944,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":32400
+    },
+    {
+        "Product ID":"P053",
+        "Product Name":"Power Bank",
+        "Category":"Electronics",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":972,
+        "Selling Price (\u20b9)":1458,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":7776
+    },
+    {
+        "Product ID":"P054",
+        "Product Name":"File Folder",
+        "Category":"Stationery",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":27,
+        "Selling Price (\u20b9)":43,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":2025
+    },
+    {
+        "Product ID":"P055",
+        "Product Name":"Desk Lamp",
+        "Category":"Furniture",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":702,
+        "Selling Price (\u20b9)":1026,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":31590
+    },
+    {
+        "Product ID":"P056",
+        "Product Name":"HDMI Cable",
+        "Category":"Accessories",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":194,
+        "Selling Price (\u20b9)":302,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":3492
+    },
+    {
+        "Product ID":"P057",
+        "Product Name":"Mouse Pad",
+        "Category":"Accessories",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":97,
+        "Selling Price (\u20b9)":162,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":291
+    },
+    {
+        "Product ID":"P058",
+        "Product Name":"Stapler",
+        "Category":"Stationery",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":119,
+        "Selling Price (\u20b9)":173,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":8925
+    },
+    {
+        "Product ID":"P059",
+        "Product Name":"Router",
+        "Category":"Electronics",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":1620,
+        "Selling Price (\u20b9)":2376,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":51840
+    },
+    {
+        "Product ID":"P060",
+        "Product Name":"Bookshelf",
+        "Category":"Furniture",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":3456,
+        "Selling Price (\u20b9)":4644,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":41472
+    },
+    {
+        "Product ID":"P061",
+        "Product Name":"Keyboard",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":448,
+        "Selling Price (\u20b9)":672,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":1344
+    },
+    {
+        "Product ID":"P062",
+        "Product Name":"Mouse",
+        "Category":"Electronics",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":224,
+        "Selling Price (\u20b9)":392,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":13440
+    },
+    {
+        "Product ID":"P063",
+        "Product Name":"Notebook",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":45,
+        "Selling Price (\u20b9)":67,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":1125
+    },
+    {
+        "Product ID":"P064",
+        "Product Name":"USB Cable",
+        "Category":"Accessories",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":134,
+        "Selling Price (\u20b9)":224,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":1608
+    },
+    {
+        "Product ID":"P065",
+        "Product Name":"Office Chair",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":2800,
+        "Selling Price (\u20b9)":3584,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":252000
+    },
+    {
+        "Product ID":"P066",
+        "Product Name":"Monitor",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":7280,
+        "Selling Price (\u20b9)":9184,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":327600
+    },
+    {
+        "Product ID":"P067",
+        "Product Name":"Pen Pack",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":56,
+        "Selling Price (\u20b9)":90,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":1400
+    },
+    {
+        "Product ID":"P068",
+        "Product Name":"Laptop Stand",
+        "Category":"Accessories",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":784,
+        "Selling Price (\u20b9)":1232,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":6272
+    },
+    {
+        "Product ID":"P069",
+        "Product Name":"Desk",
+        "Category":"Furniture",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":4704,
+        "Selling Price (\u20b9)":6160,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":352800
+    },
+    {
+        "Product ID":"P070",
+        "Product Name":"Headphones",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":1008,
+        "Selling Price (\u20b9)":1568,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":45360
+    },
+    {
+        "Product ID":"P071",
+        "Product Name":"Printer Paper",
+        "Category":"Stationery",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":246,
+        "Selling Price (\u20b9)":336,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":4428
+    },
+    {
+        "Product ID":"P072",
+        "Product Name":"Webcam",
+        "Category":"Electronics",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":1344,
+        "Selling Price (\u20b9)":2016,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":4032
+    },
+    {
+        "Product ID":"P073",
+        "Product Name":"Power Bank",
+        "Category":"Electronics",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":1008,
+        "Selling Price (\u20b9)":1512,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":75600
+    },
+    {
+        "Product ID":"P074",
+        "Product Name":"File Folder",
+        "Category":"Stationery",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":28,
+        "Selling Price (\u20b9)":45,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":896
+    },
+    {
+        "Product ID":"P075",
+        "Product Name":"Desk Lamp",
+        "Category":"Furniture",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":728,
+        "Selling Price (\u20b9)":1064,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":8736
+    },
+    {
+        "Product ID":"P076",
+        "Product Name":"HDMI Cable",
+        "Category":"Accessories",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":202,
+        "Selling Price (\u20b9)":314,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":606
+    },
+    {
+        "Product ID":"P077",
+        "Product Name":"Mouse Pad",
+        "Category":"Accessories",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":101,
+        "Selling Price (\u20b9)":168,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":6060
+    },
+    {
+        "Product ID":"P078",
+        "Product Name":"Stapler",
+        "Category":"Stationery",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":123,
+        "Selling Price (\u20b9)":179,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":3075
+    },
+    {
+        "Product ID":"P079",
+        "Product Name":"Router",
+        "Category":"Electronics",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":1680,
+        "Selling Price (\u20b9)":2464,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":20160
+    },
+    {
+        "Product ID":"P080",
+        "Product Name":"Bookshelf",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":3584,
+        "Selling Price (\u20b9)":4816,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":322560
+    },
+    {
+        "Product ID":"P081",
+        "Product Name":"Keyboard",
+        "Category":"Electronics",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":400,
+        "Selling Price (\u20b9)":600,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":18000
+    },
+    {
+        "Product ID":"P082",
+        "Product Name":"Mouse",
+        "Category":"Electronics",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":200,
+        "Selling Price (\u20b9)":350,
+        "Supplier":"National Traders",
+        "Stock Value (\u20b9)":5000
+    },
+    {
+        "Product ID":"P083",
+        "Product Name":"Notebook",
+        "Category":"Stationery",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":40,
+        "Selling Price (\u20b9)":60,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":320
+    },
+    {
+        "Product ID":"P084",
+        "Product Name":"USB Cable",
+        "Category":"Accessories",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":120,
+        "Selling Price (\u20b9)":200,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":9000
+    },
+    {
+        "Product ID":"P085",
+        "Product Name":"Office Chair",
+        "Category":"Furniture",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":2500,
+        "Selling Price (\u20b9)":3200,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":112500
+    },
+    {
+        "Product ID":"P086",
+        "Product Name":"Monitor",
+        "Category":"Electronics",
+        "Quantity":18,
+        "Purchase Price (\u20b9)":6500,
+        "Selling Price (\u20b9)":8200,
+        "Supplier":"City Stationers",
+        "Stock Value (\u20b9)":117000
+    },
+    {
+        "Product ID":"P087",
+        "Product Name":"Pen Pack",
+        "Category":"Stationery",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":50,
+        "Selling Price (\u20b9)":80,
+        "Supplier":"Shree Enterprises",
+        "Stock Value (\u20b9)":150
+    },
+    {
+        "Product ID":"P088",
+        "Product Name":"Laptop Stand",
+        "Category":"Accessories",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":700,
+        "Selling Price (\u20b9)":1100,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":52500
+    },
+    {
+        "Product ID":"P089",
+        "Product Name":"Desk",
+        "Category":"Furniture",
+        "Quantity":32,
+        "Purchase Price (\u20b9)":4200,
+        "Selling Price (\u20b9)":5500,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":134400
+    },
+    {
+        "Product ID":"P090",
+        "Product Name":"Headphones",
+        "Category":"Electronics",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":900,
+        "Selling Price (\u20b9)":1400,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":10800
+    },
+    {
+        "Product ID":"P091",
+        "Product Name":"Printer Paper",
+        "Category":"Stationery",
+        "Quantity":3,
+        "Purchase Price (\u20b9)":220,
+        "Selling Price (\u20b9)":300,
+        "Supplier":"A-One Wholesale",
+        "Stock Value (\u20b9)":660
+    },
+    {
+        "Product ID":"P092",
+        "Product Name":"Webcam",
+        "Category":"Electronics",
+        "Quantity":60,
+        "Purchase Price (\u20b9)":1200,
+        "Selling Price (\u20b9)":1800,
+        "Supplier":"Tech Supplies",
+        "Stock Value (\u20b9)":72000
+    },
+    {
+        "Product ID":"P093",
+        "Product Name":"Power Bank",
+        "Category":"Electronics",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":900,
+        "Selling Price (\u20b9)":1350,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":22500
+    },
+    {
+        "Product ID":"P094",
+        "Product Name":"File Folder",
+        "Category":"Stationery",
+        "Quantity":12,
+        "Purchase Price (\u20b9)":25,
+        "Selling Price (\u20b9)":40,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":300
+    },
+    {
+        "Product ID":"P095",
+        "Product Name":"Desk Lamp",
+        "Category":"Furniture",
+        "Quantity":90,
+        "Purchase Price (\u20b9)":650,
+        "Selling Price (\u20b9)":950,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":58500
+    },
+    {
+        "Product ID":"P096",
+        "Product Name":"HDMI Cable",
+        "Category":"Accessories",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":180,
+        "Selling Price (\u20b9)":280,
+        "Supplier":"Prime Office Mart",
+        "Stock Value (\u20b9)":8100
+    },
+    {
+        "Product ID":"P097",
+        "Product Name":"Mouse Pad",
+        "Category":"Accessories",
+        "Quantity":25,
+        "Purchase Price (\u20b9)":90,
+        "Selling Price (\u20b9)":150,
+        "Supplier":"Reliable Suppliers",
+        "Stock Value (\u20b9)":2250
+    },
+    {
+        "Product ID":"P098",
+        "Product Name":"Stapler",
+        "Category":"Stationery",
+        "Quantity":8,
+        "Purchase Price (\u20b9)":110,
+        "Selling Price (\u20b9)":160,
+        "Supplier":"ABC Traders",
+        "Stock Value (\u20b9)":880
+    },
+    {
+        "Product ID":"P099",
+        "Product Name":"Router",
+        "Category":"Electronics",
+        "Quantity":75,
+        "Purchase Price (\u20b9)":1500,
+        "Selling Price (\u20b9)":2200,
+        "Supplier":"Metro Distributors",
+        "Stock Value (\u20b9)":112500
+    },
+    {
+        "Product ID":"P100",
+        "Product Name":"Bookshelf",
+        "Category":"Furniture",
+        "Quantity":45,
+        "Purchase Price (\u20b9)":3200,
+        "Selling Price (\u20b9)":4300,
+        "Supplier":"Digital World",
+        "Stock Value (\u20b9)":144000
+    },
+    {
+        "Product ID":"P101",
+        "Product Name":"Chiku",
+        "Category":"Fruits",
+        "Quantity":200,
+        "Purchase Price (\u20b9)":120,
+        "Selling Price (\u20b9)":140,
+        "Supplier":"Fruits Corner",
+        "Stock Value (\u20b9)":24000
+    }
+]
